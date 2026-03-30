@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- PÁGINA INICIAL - SELEÇÃO DE PERFIS -->
+<!-- Esta é a primeira página que o usuário vê, onde pode escolher qual perfil deseja usar -->
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <!-- Importa os estilos CSS da página inicial -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para ícones -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Container principal com os perfis disponíveis -->
+    <main class="conteudo-principal">
+        <h1>Quem está assistindo?</h1>
+        <!-- Lista de perfis com links para acessar o catálogo -->
+        <ul class="lista-perfis">
+            <!-- PERFIL 1: Ana -->
+            <!-- Cada perfil é um item da lista com imagem, nome e link para o catálogo -->
+            <li class="item-perfil">
+                <!-- Link que leva ao catálogo quando clicado no perfil -->
+                <a href="catalogo/catalogo.html" class="perfil">
+                    <!-- Container da imagem do avatar -->
+                    <figure class="avatar-container">
+                        <!-- Span com estilos de tema específico para o avatar -->
+                        <span class="imagem-perfil tema-cris" aria-hidden="true">
+                            <!-- Span contendo o ícone (imagem circular) -->
+                            <span class="icone-avatar">
+                                <img src="/img/ana.png" alt="Perfil de Ana" width="128" height="128">
+                            </span>
+                        </span>
+                    </figure>
+                    <span class="nome-perfil">Ana</span>
+                </a>
+            </li>
+            <!-- perfil 2 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil">
+                    <figure class="avatar-container">
+                        <span class="imagem-perfil" aria-hidden="true">
+                            <span class="icone-avatar">
+                                <img src="/img/perfil5.png" alt="Perfil de Maria" width="128" height="128">
+                            </span>
+                        </span>
+                    </figure>
+                    <span class="nome-perfil">Nicky</span>
+                </a>
+            </li>
+            <!-- perfil 3 -->
+            <li class="item-perfil">
+                <a href="catalogo/catalogo.html" class="perfil">
+                    <figure class="avatar-container">
+                        <span class="imagem-perfil" aria-hidden="true">
+                            <span class="icone-avatar">
+                                <img src="/img/sophia.png" alt="Perfil de Sophia" width="128" height="128">
+                            </span>
+                        </span>
+                    </figure>
+                    <span class="nome-perfil">Sophia</span>
+                </a>
+            </li>
+            <!-- Botão para adicionar novo perfil -->
+            <li class="item-perfil item-adicionar">
+                <button class="btn-novo-perfil" id="btn-add-perfil">
+                    <figure class="avatar-container">
+                        <span class="imagem-perfil" aria-hidden="true">
+                            <span class="icone-avatar">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </span>
+                    </figure>
+                    <span class="nome-perfil">Adicionar Perfil</span>
+                </button>
+            </li>
+
+        </ul>
+        <section class="gerenciar-perfis">
+           <button class="botao-gerenciar">Gerenciar Perfis</button>  
+        </section>
+
+    </main>
+    <script>
+        // Adiciona event listeners em cada perfil para armazenar informações no localStorage
+        const perfis = document.querySelectorAll('.item-perfil:not(.item-adicionar)');
+        const btnAddPerfil = document.getElementById('btn-add-perfil');
+        
+        perfis.forEach(perfil => {
+            perfil.addEventListener('click', (e) => {
+                // Previne navegação padrão para processar dados primeiro
+                e.preventDefault();
+                
+                // Extrai o nome do perfil
+                const nomePerfil = perfil.querySelector('.nome-perfil').textContent;
+                
+                // Extrai a URL da imagem do perfil
+                const imagemPerfil = perfil.querySelector('img').src;
+                
+                // Armazena os dados no localStorage
+                localStorage.setItem('perfilAtivoNome', nomePerfil);
+                localStorage.setItem('perfilAtivoImagem', imagemPerfil);
+                
+                // Redireciona para o catálogo
+                window.location.href = 'catalogo/catalogo.html';
+            });
+        });
+        
+        // Evento para o botão de adicionar novo perfil
+        if (btnAddPerfil) {
+            btnAddPerfil.addEventListener('click', (e) => {
+                e.preventDefault();
+                alert('Funcionalidade de adicionar novo perfil em desenvolvimento!');
+                // Aqui você pode adicionar a lógica para criar um novo perfil
+            });
+        }
+    </script>
+</body>
+</html>

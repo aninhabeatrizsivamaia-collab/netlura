@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!-- PÁGINA DO CATÁLOGO - LISTAGEM DE FILMES -->
+<!-- Página principal mostrando carrosséis de filmes por categoria -->
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <!-- Estilos CSS do catálogo -->
+    <link rel="stylesheet" href="catalogo.css">
+    <!-- Ícones Font Awesome para botões e elementos visuais -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Fonte Roboto do Google Fonts para estilo Netflix -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVBAR/HEADER - Navegação superior fixa -->
+    <header class="navbar" id="navbar">
+        <div class="navbar-left">
+            <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+                alt="Netflix">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" class="active">Início</a></li>
+                    <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Séries</a></li>
+                    <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Filmes</a></li>
+                    <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Jogos</a></li>
+                    <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Bombando</a></li>
+                    <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Minha lista</a></li>
+                    <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Navegue por idioma</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="navbar-right">
+            <i class="fas fa-search icon"></i>
+            <a href="../index.html" class="kids-link">Seu nome</a>
+            <div class="nav-notification">
+                <i class="fas fa-bell icon"></i>
+                <span class="notification-badge">42</span>
+            </div>
+            <a href="../index.html" class="profile-menu" style="text-decoration: none; color: inherit;">
+                <img class="profile-icon" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
+                    alt="Profile">
+                <i class="fas fa-caret-down icon" style="font-size: 14px; margin-left: 5px;"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Sliders Container -->
+    <main class="sliders-container" id="main-content">
+        <!-- Javascript will inject the rows here -->
+    </main>
+
+    <!-- FOOTER - Rodapé com informações e links -->
+    <footer>
+        <div class="footer-content">
+            <!-- Branding do footer -->
+            <a href="https://www.netflix.com" target="_blank">
+                <p>Imersão Netflix</p>
+            </a>
+            <!-- Links diversos do footer -->
+            <ul class="footer-links">
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Perguntas frequentes</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Centro de ajuda</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Conta</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Imprensa</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Relações com investidores</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Carreiras</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Formas de assistir</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Termos de uso</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Privacidade</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Preferências de cookies</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Informações corporativas</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Entre em contato</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Teste de velocidade</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Avisos legais</a></li>
+                <li><a href="http://127.0.0.1:5500/catalogo/catalogo.html" target="_blank">Só na Netflix</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- SCRIPT PRINCIPAL - Importa o módulo main.js que orquestra toda a página -->
+    <!-- type="module" permite usar ES6 import/export -->
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
